@@ -20,7 +20,7 @@ classifiers = [
     "Programming Language :: Python :: 3.12",
 ]
 dependencies = [
-    "mcp==1.30.0",
+    "mcp==2.3.0",
     "requests==2.33.0",
     "urllib3==2.8.0",
 ]
